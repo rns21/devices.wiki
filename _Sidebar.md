@@ -1,0 +1,3 @@
+- [Welcome](index.md)
+    - [Architecture](rdkv/RDK_V_Architecture.md)
+    - [Try Out RDK-V](rdkv/RDK_V_TryOutRDK.md)
