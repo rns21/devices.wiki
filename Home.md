@@ -1,6 +1,6 @@
 # RDK Devices
 RDK is already ported and available on a wide range of SoC platforms addressing varying device profiles with varying capabilities. In addition to this, RDKM also offers a wide range of RDK Video Accelerator devices – the carrier grade off-the-shelf set top box devices that Operators can adopt and release to market with minimal time
-
+# This is a sample
 ## Available Devices
 For details of available SoC reference platforms, White labeled boards and Accelerator devices follow [this link](https://rns21.github.io/devices/)
 
