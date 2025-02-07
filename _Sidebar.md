@@ -1,3 +1,3 @@
-- [Welcome](index.md)
-    - [Architecture](rdkv/RDK_V_Architecture.md)
-    - [Try Out RDK-V](rdkv/RDK_V_TryOutRDK.md)
+- [Welcome](https://github.com/rns21/devices/wiki/index)
+    - [Architecture](https://github.com/rns21/devices/wiki/RDK_V_Architecture)
+    - [Try Out RDK-V](https://github.com/rns21/devices/wiki/RDK_V_TryOutRDK)
